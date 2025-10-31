@@ -1,0 +1,14 @@
+2025-11-01 00:37:09,664 - trading_bot - INFO - Bot initialized successfully
+2025-11-01 00:37:09,665 - trading_bot - INFO - Using TESTNET environment
+2025-11-01 00:37:10,312 - trading_bot - INFO - API connection successful
+2025-11-01 00:37:10,313 - trading_bot - INFO - Account balance: 5000.00000000 USDT
+2025-11-01 00:37:11,314 - trading_bot - INFO - Fetching account balance
+2025-11-01 00:37:11,492 - trading_bot - INFO - Account balance: {
+  "totalWalletBalance": "5000.00000000",
+  "availableBalance": "5000.00000000",
+  "totalUnrealizedProfit": "0.00000000"
+}
+2025-11-01 00:37:12,671 - trading_bot - INFO - Current price for BTCUSDT: 109147.2
+2025-11-01 00:37:13,672 - trading_bot - INFO - Order parameters validated: BTCUSDT BUY LIMIT qty=0.001
+2025-11-01 00:37:13,672 - trading_bot - INFO - Placing LIMIT order: BUY 0.001 BTCUSDT @ 103689.84
+2025-11-01 00:37:13,857 - trading_bot - ERROR - Binance API error placing limit order: Price not increased by tick size. (Code: -4014)

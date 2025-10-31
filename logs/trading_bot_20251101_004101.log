@@ -1,0 +1,96 @@
+2025-11-01 00:41:23,536 - __main__ - INFO - Bot initialized successfully
+2025-11-01 00:41:23,536 - __main__ - INFO - Using TESTNET environment
+2025-11-01 00:41:24,146 - __main__ - INFO - API connection successful
+2025-11-01 00:41:24,147 - __main__ - INFO - Account balance: 5000.00000000 USDT
+2025-11-01 00:42:30,120 - __main__ - INFO - Current price for XRPUSDT: 2.5012
+2025-11-01 00:43:03,062 - __main__ - INFO - Order parameters validated: XRPUSDT BUY LIMIT qty=30.0
+2025-11-01 00:43:03,062 - __main__ - INFO - Placing LIMIT order: BUY 30.0 XRPUSDT @ 2.5
+2025-11-01 00:43:03,229 - __main__ - INFO - Limit order placed successfully: {
+  "orderId": 896817814,
+  "symbol": "XRPUSDT",
+  "status": "NEW",
+  "clientOrderId": "CZMpk7aOKHvBHnxvSyBvbn",
+  "price": "2.5000",
+  "avgPrice": "0.00",
+  "origQty": "30.0",
+  "executedQty": "0.0",
+  "cumQty": "0.0",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.0000",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1761937983704
+}
+2025-11-01 00:43:03,229 - __main__ - INFO - ============================================================
+2025-11-01 00:43:03,230 - __main__ - INFO - ORDER DETAILS:
+2025-11-01 00:43:03,230 - __main__ - INFO -   Order ID: 896817814
+2025-11-01 00:43:03,230 - __main__ - INFO -   Symbol: XRPUSDT
+2025-11-01 00:43:03,230 - __main__ - INFO -   Side: BUY
+2025-11-01 00:43:03,230 - __main__ - INFO -   Type: LIMIT
+2025-11-01 00:43:03,230 - __main__ - INFO -   Status: NEW
+2025-11-01 00:43:03,230 - __main__ - INFO -   Quantity: 30.0
+2025-11-01 00:43:03,231 - __main__ - INFO -   Price: 2.5000
+2025-11-01 00:43:03,231 - __main__ - INFO -   Executed Qty: 0.0
+2025-11-01 00:43:03,231 - __main__ - INFO -   Avg Price: 0.00
+2025-11-01 00:43:03,231 - __main__ - INFO -   Time: 2025-11-01 00:43:03.704000
+2025-11-01 00:43:03,231 - __main__ - INFO - ============================================================
+2025-11-01 00:46:27,964 - __main__ - INFO - Fetching account balance
+2025-11-01 00:46:28,148 - __main__ - INFO - Account balance: {
+  "totalWalletBalance": "5000.00000000",
+  "availableBalance": "4996.25000000",
+  "totalUnrealizedProfit": "0.00000000"
+}
+2025-11-01 00:48:10,521 - __main__ - INFO - Fetching order status: XRPUSDT order_id=896817814
+2025-11-01 00:48:10,983 - __main__ - INFO - Order status: NEW
+2025-11-01 00:49:26,607 - __main__ - INFO - Order parameters validated: XRPUSDT BUY MARKET qty=30.0
+2025-11-01 00:49:26,607 - __main__ - INFO - Placing MARKET order: BUY 30.0 XRPUSDT
+2025-11-01 00:49:27,089 - __main__ - INFO - Market order placed successfully: {
+  "orderId": 896921616,
+  "symbol": "XRPUSDT",
+  "status": "NEW",
+  "clientOrderId": "hcPOFsA3iOOj7HTx8m2Xe6",
+  "price": "0.0000",
+  "avgPrice": "0.00",
+  "origQty": "30.0",
+  "executedQty": "0.0",
+  "cumQty": "0.0",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.0000",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1761938367555
+}
+2025-11-01 00:49:27,089 - __main__ - INFO - ============================================================
+2025-11-01 00:49:27,089 - __main__ - INFO - ORDER DETAILS:
+2025-11-01 00:49:27,090 - __main__ - INFO -   Order ID: 896921616
+2025-11-01 00:49:27,090 - __main__ - INFO -   Symbol: XRPUSDT
+2025-11-01 00:49:27,090 - __main__ - INFO -   Side: BUY
+2025-11-01 00:49:27,090 - __main__ - INFO -   Type: MARKET
+2025-11-01 00:49:27,090 - __main__ - INFO -   Status: NEW
+2025-11-01 00:49:27,090 - __main__ - INFO -   Quantity: 30.0
+2025-11-01 00:49:27,090 - __main__ - INFO -   Price: 0.0000
+2025-11-01 00:49:27,091 - __main__ - INFO -   Executed Qty: 0.0
+2025-11-01 00:49:27,091 - __main__ - INFO -   Avg Price: 0.00
+2025-11-01 00:49:27,091 - __main__ - INFO -   Time: 2025-11-01 00:49:27.555000
+2025-11-01 00:49:27,091 - __main__ - INFO - ============================================================
+2025-11-01 00:50:27,451 - __main__ - INFO - Bot shutdown initiated by user

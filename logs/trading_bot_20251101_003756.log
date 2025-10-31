@@ -1,0 +1,8 @@
+2025-11-01 00:38:22,370 - __main__ - INFO - Bot initialized successfully
+2025-11-01 00:38:22,371 - __main__ - INFO - Using TESTNET environment
+2025-11-01 00:38:23,258 - __main__ - INFO - API connection successful
+2025-11-01 00:38:23,259 - __main__ - INFO - Account balance: 5000.00000000 USDT
+2025-11-01 00:39:00,731 - __main__ - INFO - Order parameters validated: BTCUSDT BUY LIMIT qty=7e-07
+2025-11-01 00:39:00,731 - __main__ - INFO - Placing LIMIT order: BUY 7e-07 BTCUSDT @ 108000.0
+2025-11-01 00:39:10,736 - __main__ - ERROR - Unexpected error placing limit order: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=10)
+2025-11-01 00:39:52,693 - __main__ - INFO - Bot shutdown initiated by user

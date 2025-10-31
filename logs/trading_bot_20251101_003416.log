@@ -1,0 +1,17 @@
+2025-11-01 00:34:37,326 - __main__ - INFO - Bot initialized successfully
+2025-11-01 00:34:37,328 - __main__ - INFO - Using TESTNET environment
+2025-11-01 00:34:38,081 - __main__ - INFO - API connection successful
+2025-11-01 00:34:38,081 - __main__ - INFO - Account balance: 5000.00000000 USDT
+2025-11-01 00:34:52,063 - __main__ - INFO - Fetching account balance
+2025-11-01 00:34:52,538 - __main__ - INFO - Account balance: {
+  "totalWalletBalance": "5000.00000000",
+  "availableBalance": "5000.00000000",
+  "totalUnrealizedProfit": "0.00000000"
+}
+2025-11-01 00:35:15,637 - __main__ - INFO - Current price for BTCUSDT: 109145.6
+2025-11-01 00:36:12,806 - __main__ - INFO - Order parameters validated: BTCUSDT BUY LIMIT qty=1.0
+2025-11-01 00:36:12,806 - __main__ - INFO - Placing LIMIT order: BUY 1.0 BTCUSDT @ 108000.0
+2025-11-01 00:36:13,314 - __main__ - ERROR - Binance API error placing limit order: Margin is insufficient. (Code: -2019)
+2025-11-01 00:36:38,497 - __main__ - INFO - Cancelling order: BTCUSDT order_id=324
+2025-11-01 00:36:38,664 - __main__ - ERROR - Error cancelling order: Unknown order sent.
+2025-11-01 00:36:43,799 - __main__ - INFO - Bot shutdown initiated by user
